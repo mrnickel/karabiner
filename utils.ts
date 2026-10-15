@@ -189,3 +189,60 @@ export function rectangle(name: string): LayerCommand {
 export function app(name: string): LayerCommand {
   return open(`-a '${name}.app'`);
 }
+
+/**
+ * Home row mods: each key types its own letter when tapped, and acts as a
+ * modifier when held. Scoped to the built-in keyboard by default, so an
+ * external board that already does this in firmware is left alone — note this
+ * matches the keyboard the keystroke *came from*, not merely what is plugged in,
+ * so the laptop keys keep their mods even while the external board is connected.
+ */
+export function homeRowMods(
+  mods: { [key_code in KeyCode]?: KeyCode },
+  {
+    builtInKeyboardOnly = true,
+    tapTimeout = 200,
+  }: { builtInKeyboardOnly?: boolean; tapTimeout?: number } = {}
+): KarabinerRules {
+  return {
+    description: `Home row mods${
+      builtInKeyboardOnly ? " (built-in keyboard only)" : ""
+    }`,
+    manipulators: Object.entries(mods).map(
+      ([key_code, modifier]): Manipulator => ({
+        description: `${key_code} -> ${modifier} when held`,
+        type: "basic",
+        from: {
+          key_code: key_code as KeyCode,
+          modifiers: {
+            optional: ["any"],
+          },
+        },
+        to: [
+          {
+            key_code: modifier as KeyCode,
+            lazy: true,
+          },
+        ],
+        to_if_alone: [
+          {
+            key_code: key_code as KeyCode,
+          },
+        ],
+        parameters: {
+          "basic.to_if_alone_timeout_milliseconds": tapTimeout,
+        },
+        ...(builtInKeyboardOnly
+          ? {
+              conditions: [
+                {
+                  type: "device_if" as const,
+                  identifiers: [{ is_built_in_keyboard: true }],
+                },
+              ],
+            }
+          : {}),
+      })
+    ),
+  };
+}

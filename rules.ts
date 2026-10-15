@@ -1,6 +1,12 @@
 import fs from "fs";
 import { KarabinerRules } from "./types";
-import { createHyperSubLayers, app, open, rectangle } from "./utils";
+import {
+  createHyperSubLayers,
+  app,
+  open,
+  rectangle,
+  homeRowMods,
+} from "./utils";
 
 const rules: KarabinerRules[] = [
   // Define the Hyper key itself
@@ -279,6 +285,19 @@ const rules: KarabinerRules[] = [
         to: [{ key_code: "rewind" }],
       },
     },
+  }),
+  // Keep this last. Karabiner stops at the first matching manipulator, so the
+  // Hyper sublayers above get first refusal on the home row keys they use.
+  homeRowMods({
+    // GACS, pinky to index, mirrored across both hands
+    a: "left_command",
+    s: "left_option",
+    d: "left_control",
+    f: "left_shift",
+    j: "right_shift",
+    k: "right_control",
+    l: "right_option",
+    semicolon: "right_command",
   }),
 ];
 

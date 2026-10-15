@@ -16,6 +16,8 @@ export interface Manipulator {
 
 export interface Parameters {
   "basic.simultaneous_threshold_milliseconds"?: number;
+  "basic.to_if_alone_timeout_milliseconds"?: number;
+  "basic.to_if_held_down_threshold_milliseconds"?: number;
 }
 
 type Conditions =
@@ -39,7 +41,7 @@ type DeviceCondition = {
     | "device_unless"
     | "device_exists_if"
     | "device_exists_unless";
-  identifiers: Identifiers;
+  identifiers: Identifiers[];
   description?: string;
 };
 
@@ -108,6 +110,11 @@ export interface Modifiers {
 export interface To {
   key_code?: KeyCode;
   modifiers?: string[];
+  /**
+   * Hold the modifier back until another key is pressed, so that tapping the
+   * key alone never leaks a stray modifier to the OS. Required for home row mods.
+   */
+  lazy?: boolean;
   shell_command?: string;
   set_variable?: {
     name: string;
