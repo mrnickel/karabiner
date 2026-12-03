@@ -10,6 +10,11 @@ export interface Manipulator {
   to?: To[];
   to_after_key_up?: To[];
   to_if_alone?: To[];
+  to_if_held_down?: To[];
+  to_delayed_action?: {
+    to_if_invoked?: To[];
+    to_if_canceled?: To[];
+  };
   parameters?: Parameters;
   conditions?: Conditions[];
 }
@@ -18,9 +23,10 @@ export interface Parameters {
   "basic.simultaneous_threshold_milliseconds"?: number;
   "basic.to_if_alone_timeout_milliseconds"?: number;
   "basic.to_if_held_down_threshold_milliseconds"?: number;
+  "basic.to_delayed_action_delay_milliseconds"?: number;
 }
 
-type Conditions =
+export type Conditions =
   | FrontMostApplicationCondition
   | DeviceCondition
   | KeybaordTypeCondition
@@ -45,7 +51,7 @@ type DeviceCondition = {
   description?: string;
 };
 
-interface Identifiers {
+export interface Identifiers {
   vendor_id?: number;
   product_id?: number;
   location_id?: number;
@@ -128,6 +134,15 @@ export interface To {
    * @see: {@link https://karabiner-elements.pqrs.org/docs/json/complex-modifications-manipulator-definition/to/software_function/iokit_power_management_sleep_system/}
    */
   software_function?: SoftwareFunction;
+  /**
+   * Stop the rest of this manipulator's pending events (to_if_held_down,
+   * to_delayed_action) once this event is sent.
+   */
+  halt?: boolean;
+  /**
+   * Send this one event only if the conditions hold (Karabiner-Elements 15.3.7+).
+   */
+  conditions?: Conditions[];
 }
 
 export interface MouseKey {

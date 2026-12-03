@@ -1,4 +1,10 @@
-import { To, KeyCode, Manipulator, KarabinerRules } from "./types";
+import {
+  To,
+  KeyCode,
+  Manipulator,
+  KarabinerRules,
+  Identifiers,
+} from "./types";
 
 /**
  * Custom way to describe a command in a layer
@@ -192,57 +198,64 @@ export function app(name: string): LayerCommand {
 
 /**
  * Home row mods: each key types its own letter when tapped, and acts as a
- * modifier when held. Scoped to the built-in keyboard by default, so an
- * external board that already does this in firmware is left alone — note this
- * matches the keyboard the keystroke *came from*, not merely what is plugged in,
- * so the laptop keys keep their mods even while the external board is connected.
+ * modifier when held past `holdThreshold` ms. Only applies to keystrokes that
+ * come from one of `devices`, and switches off while the Hyper key is held so
+ * the Hyper layers keep h/j/k/l etc.
+ *
+ * A key can be typed two ways: by to_if_alone (tapped and released on its own)
+ * or by to_if_canceled (another key went down within the threshold, i.e. a
+ * roll). When both fire the letter doubles, so each key sets a "typed" flag and
+ * both events check it — whichever comes second does nothing.
  */
 export function homeRowMods(
   mods: { [key_code in KeyCode]?: KeyCode },
   {
-    builtInKeyboardOnly = true,
-    tapTimeout = 200,
-  }: { builtInKeyboardOnly?: boolean; tapTimeout?: number } = {}
+    devices,
+    holdThreshold = 200,
+  }: { devices: Identifiers[]; holdThreshold?: number }
 ): KarabinerRules {
   return {
-    description: `Home row mods${
-      builtInKeyboardOnly ? " (built-in keyboard only)" : ""
-    }`,
+    description: "Home row mods",
     manipulators: Object.entries(mods).map(
-      ([key_code, modifier]): Manipulator => ({
-        description: `${key_code} -> ${modifier} when held`,
-        type: "basic",
-        from: {
-          key_code: key_code as KeyCode,
-          modifiers: {
-            optional: ["any"],
-          },
-        },
-        to: [
+      ([key_code, modifier]): Manipulator => {
+        const key = key_code as KeyCode;
+        const typed = `hrm_${key}_typed`;
+        const typeOnce: To[] = [
           {
-            key_code: modifier as KeyCode,
-            lazy: true,
+            key_code: key,
+            conditions: [{ type: "variable_unless", name: typed, value: 1 }],
           },
-        ],
-        to_if_alone: [
-          {
-            key_code: key_code as KeyCode,
+          { set_variable: { name: typed, value: 1 } },
+        ];
+
+        return {
+          description: `${key} -> ${modifier} when held`,
+          type: "basic",
+          from: {
+            key_code: key,
+            modifiers: {
+              optional: ["any"],
+            },
           },
-        ],
-        parameters: {
-          "basic.to_if_alone_timeout_milliseconds": tapTimeout,
-        },
-        ...(builtInKeyboardOnly
-          ? {
-              conditions: [
-                {
-                  type: "device_if" as const,
-                  identifiers: [{ is_built_in_keyboard: true }],
-                },
-              ],
-            }
-          : {}),
-      })
+          to: [{ set_variable: { name: typed, value: 0 } }],
+          to_if_alone: [{ ...typeOnce[0], halt: true }, typeOnce[1]],
+          to_if_held_down: [{ key_code: modifier as KeyCode }],
+          to_delayed_action: { to_if_canceled: typeOnce },
+          // Releasing the key cancels the pending to_delayed_action
+          to_after_key_up: [
+            { set_variable: { name: `hrm_${key}_up`, value: 1 }, halt: true },
+          ],
+          parameters: {
+            "basic.to_if_alone_timeout_milliseconds": holdThreshold,
+            "basic.to_if_held_down_threshold_milliseconds": holdThreshold,
+            "basic.to_delayed_action_delay_milliseconds": holdThreshold,
+          },
+          conditions: [
+            { type: "device_if", identifiers: devices },
+            { type: "variable_unless", name: "hyper", value: 1 },
+          ],
+        };
+      }
     ),
   };
 }

@@ -46,6 +46,210 @@
             ]
           },
           {
+            "description": "Hyper Key + 0",
+            "manipulators": [
+              {
+                "description": "Start of line",
+                "to": [
+                  {
+                    "key_code": "left_arrow",
+                    "modifiers": [
+                      "left_command"
+                    ]
+                  }
+                ],
+                "type": "basic",
+                "from": {
+                  "key_code": "0",
+                  "modifiers": {
+                    "optional": [
+                      "any"
+                    ]
+                  }
+                },
+                "conditions": [
+                  {
+                    "type": "variable_if",
+                    "name": "hyper",
+                    "value": 1
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_0",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_4",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_spacebar",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_h",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_j",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_k",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_l",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_g",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_b",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_o",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_w",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_s",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_v",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_c",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "Hyper Key + 4",
+            "manipulators": [
+              {
+                "description": "End of line",
+                "to": [
+                  {
+                    "key_code": "right_arrow",
+                    "modifiers": [
+                      "left_command"
+                    ]
+                  }
+                ],
+                "type": "basic",
+                "from": {
+                  "key_code": "4",
+                  "modifiers": {
+                    "optional": [
+                      "any"
+                    ]
+                  }
+                },
+                "conditions": [
+                  {
+                    "type": "variable_if",
+                    "name": "hyper",
+                    "value": 1
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_0",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_4",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_spacebar",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_h",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_j",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_k",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_l",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_g",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_b",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_o",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_w",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_s",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_v",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_c",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "description": "Hyper Key + spacebar",
             "manipulators": [
               {
@@ -72,7 +276,540 @@
                   },
                   {
                     "type": "variable_if",
+                    "name": "hyper_sublayer_0",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_4",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
                     "name": "hyper_sublayer_spacebar",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_h",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_j",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_k",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_l",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_g",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_b",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_o",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_w",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_s",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_v",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_c",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "Hyper Key + h",
+            "manipulators": [
+              {
+                "description": "Left",
+                "to": [
+                  {
+                    "key_code": "left_arrow"
+                  }
+                ],
+                "type": "basic",
+                "from": {
+                  "key_code": "h",
+                  "modifiers": {
+                    "optional": [
+                      "any"
+                    ]
+                  }
+                },
+                "conditions": [
+                  {
+                    "type": "variable_if",
+                    "name": "hyper",
+                    "value": 1
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_0",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_4",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_spacebar",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_h",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_j",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_k",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_l",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_g",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_b",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_o",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_w",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_s",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_v",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_c",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "Hyper Key + j",
+            "manipulators": [
+              {
+                "description": "Down",
+                "to": [
+                  {
+                    "key_code": "down_arrow"
+                  }
+                ],
+                "type": "basic",
+                "from": {
+                  "key_code": "j",
+                  "modifiers": {
+                    "optional": [
+                      "any"
+                    ]
+                  }
+                },
+                "conditions": [
+                  {
+                    "type": "variable_if",
+                    "name": "hyper",
+                    "value": 1
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_0",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_4",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_spacebar",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_h",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_j",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_k",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_l",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_g",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_b",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_o",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_w",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_s",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_v",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_c",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "Hyper Key + k",
+            "manipulators": [
+              {
+                "description": "Up",
+                "to": [
+                  {
+                    "key_code": "up_arrow"
+                  }
+                ],
+                "type": "basic",
+                "from": {
+                  "key_code": "k",
+                  "modifiers": {
+                    "optional": [
+                      "any"
+                    ]
+                  }
+                },
+                "conditions": [
+                  {
+                    "type": "variable_if",
+                    "name": "hyper",
+                    "value": 1
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_0",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_4",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_spacebar",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_h",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_j",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_k",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_l",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_g",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_b",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_o",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_w",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_s",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_v",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_c",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "Hyper Key + l",
+            "manipulators": [
+              {
+                "description": "Right",
+                "to": [
+                  {
+                    "key_code": "right_arrow"
+                  }
+                ],
+                "type": "basic",
+                "from": {
+                  "key_code": "l",
+                  "modifiers": {
+                    "optional": [
+                      "any"
+                    ]
+                  }
+                },
+                "conditions": [
+                  {
+                    "type": "variable_if",
+                    "name": "hyper",
+                    "value": 1
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_0",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_4",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_spacebar",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_h",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_j",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_k",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_l",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_g",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_b",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_o",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_w",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_s",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_v",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_c",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "Hyper Key + g",
+            "manipulators": [
+              {
+                "description": "Top of document",
+                "to": [
+                  {
+                    "key_code": "up_arrow",
+                    "modifiers": [
+                      "left_command"
+                    ]
+                  }
+                ],
+                "type": "basic",
+                "from": {
+                  "key_code": "g",
+                  "modifiers": {
+                    "optional": [
+                      "any"
+                    ]
+                  }
+                },
+                "conditions": [
+                  {
+                    "type": "variable_if",
+                    "name": "hyper",
+                    "value": 1
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_0",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_4",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_spacebar",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_h",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_j",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_k",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_l",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_g",
                     "value": 0
                   },
                   {
@@ -142,7 +879,42 @@
                 "conditions": [
                   {
                     "type": "variable_if",
+                    "name": "hyper_sublayer_0",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_4",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
                     "name": "hyper_sublayer_spacebar",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_h",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_j",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_k",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_l",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_g",
                     "value": 0
                   },
                   {
@@ -308,7 +1080,42 @@
                 "conditions": [
                   {
                     "type": "variable_if",
+                    "name": "hyper_sublayer_0",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_4",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
                     "name": "hyper_sublayer_spacebar",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_h",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_j",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_k",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_l",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_g",
                     "value": 0
                   },
                   {
@@ -618,7 +1425,42 @@
                 "conditions": [
                   {
                     "type": "variable_if",
+                    "name": "hyper_sublayer_0",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_4",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
                     "name": "hyper_sublayer_spacebar",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_h",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_j",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_k",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_l",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_g",
                     "value": 0
                   },
                   {
@@ -1048,7 +1890,42 @@
                 "conditions": [
                   {
                     "type": "variable_if",
+                    "name": "hyper_sublayer_0",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_4",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
                     "name": "hyper_sublayer_spacebar",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_h",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_j",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_k",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_l",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_g",
                     "value": 0
                   },
                   {
@@ -1356,7 +2233,42 @@
                 "conditions": [
                   {
                     "type": "variable_if",
+                    "name": "hyper_sublayer_0",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_4",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
                     "name": "hyper_sublayer_spacebar",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_h",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_j",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_k",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_l",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_g",
                     "value": 0
                   },
                   {
@@ -1643,7 +2555,42 @@
                 "conditions": [
                   {
                     "type": "variable_if",
+                    "name": "hyper_sublayer_0",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_4",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
                     "name": "hyper_sublayer_spacebar",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_h",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_j",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_k",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_l",
+                    "value": 0
+                  },
+                  {
+                    "type": "variable_if",
+                    "name": "hyper_sublayer_g",
                     "value": 0
                   },
                   {
@@ -1750,10 +2697,10 @@
             ]
           },
           {
-            "description": "Home row mods (built-in keyboard only)",
+            "description": "Home row mods",
             "manipulators": [
               {
-                "description": "a -> left_command when held",
+                "description": "a -> left_control when held",
                 "type": "basic",
                 "from": {
                   "key_code": "a",
@@ -1765,17 +2712,69 @@
                 },
                 "to": [
                   {
-                    "key_code": "left_command",
-                    "lazy": true
+                    "set_variable": {
+                      "name": "hrm_a_typed",
+                      "value": 0
+                    }
                   }
                 ],
                 "to_if_alone": [
                   {
-                    "key_code": "a"
+                    "key_code": "a",
+                    "conditions": [
+                      {
+                        "type": "variable_unless",
+                        "name": "hrm_a_typed",
+                        "value": 1
+                      }
+                    ],
+                    "halt": true
+                  },
+                  {
+                    "set_variable": {
+                      "name": "hrm_a_typed",
+                      "value": 1
+                    }
+                  }
+                ],
+                "to_if_held_down": [
+                  {
+                    "key_code": "left_control"
+                  }
+                ],
+                "to_delayed_action": {
+                  "to_if_canceled": [
+                    {
+                      "key_code": "a",
+                      "conditions": [
+                        {
+                          "type": "variable_unless",
+                          "name": "hrm_a_typed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "set_variable": {
+                        "name": "hrm_a_typed",
+                        "value": 1
+                      }
+                    }
+                  ]
+                },
+                "to_after_key_up": [
+                  {
+                    "set_variable": {
+                      "name": "hrm_a_up",
+                      "value": 1
+                    },
+                    "halt": true
                   }
                 ],
                 "parameters": {
-                  "basic.to_if_alone_timeout_milliseconds": 200
+                  "basic.to_if_alone_timeout_milliseconds": 200,
+                  "basic.to_if_held_down_threshold_milliseconds": 200,
+                  "basic.to_delayed_action_delay_milliseconds": 200
                 },
                 "conditions": [
                   {
@@ -1783,8 +2782,16 @@
                     "identifiers": [
                       {
                         "is_built_in_keyboard": true
+                      },
+                      {
+                        "vendor_id": 10730
                       }
                     ]
+                  },
+                  {
+                    "type": "variable_unless",
+                    "name": "hyper",
+                    "value": 1
                   }
                 ]
               },
@@ -1801,17 +2808,69 @@
                 },
                 "to": [
                   {
-                    "key_code": "left_option",
-                    "lazy": true
+                    "set_variable": {
+                      "name": "hrm_s_typed",
+                      "value": 0
+                    }
                   }
                 ],
                 "to_if_alone": [
                   {
-                    "key_code": "s"
+                    "key_code": "s",
+                    "conditions": [
+                      {
+                        "type": "variable_unless",
+                        "name": "hrm_s_typed",
+                        "value": 1
+                      }
+                    ],
+                    "halt": true
+                  },
+                  {
+                    "set_variable": {
+                      "name": "hrm_s_typed",
+                      "value": 1
+                    }
+                  }
+                ],
+                "to_if_held_down": [
+                  {
+                    "key_code": "left_option"
+                  }
+                ],
+                "to_delayed_action": {
+                  "to_if_canceled": [
+                    {
+                      "key_code": "s",
+                      "conditions": [
+                        {
+                          "type": "variable_unless",
+                          "name": "hrm_s_typed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "set_variable": {
+                        "name": "hrm_s_typed",
+                        "value": 1
+                      }
+                    }
+                  ]
+                },
+                "to_after_key_up": [
+                  {
+                    "set_variable": {
+                      "name": "hrm_s_up",
+                      "value": 1
+                    },
+                    "halt": true
                   }
                 ],
                 "parameters": {
-                  "basic.to_if_alone_timeout_milliseconds": 200
+                  "basic.to_if_alone_timeout_milliseconds": 200,
+                  "basic.to_if_held_down_threshold_milliseconds": 200,
+                  "basic.to_delayed_action_delay_milliseconds": 200
                 },
                 "conditions": [
                   {
@@ -1819,13 +2878,21 @@
                     "identifiers": [
                       {
                         "is_built_in_keyboard": true
+                      },
+                      {
+                        "vendor_id": 10730
                       }
                     ]
+                  },
+                  {
+                    "type": "variable_unless",
+                    "name": "hyper",
+                    "value": 1
                   }
                 ]
               },
               {
-                "description": "d -> left_control when held",
+                "description": "d -> left_command when held",
                 "type": "basic",
                 "from": {
                   "key_code": "d",
@@ -1837,17 +2904,69 @@
                 },
                 "to": [
                   {
-                    "key_code": "left_control",
-                    "lazy": true
+                    "set_variable": {
+                      "name": "hrm_d_typed",
+                      "value": 0
+                    }
                   }
                 ],
                 "to_if_alone": [
                   {
-                    "key_code": "d"
+                    "key_code": "d",
+                    "conditions": [
+                      {
+                        "type": "variable_unless",
+                        "name": "hrm_d_typed",
+                        "value": 1
+                      }
+                    ],
+                    "halt": true
+                  },
+                  {
+                    "set_variable": {
+                      "name": "hrm_d_typed",
+                      "value": 1
+                    }
+                  }
+                ],
+                "to_if_held_down": [
+                  {
+                    "key_code": "left_command"
+                  }
+                ],
+                "to_delayed_action": {
+                  "to_if_canceled": [
+                    {
+                      "key_code": "d",
+                      "conditions": [
+                        {
+                          "type": "variable_unless",
+                          "name": "hrm_d_typed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "set_variable": {
+                        "name": "hrm_d_typed",
+                        "value": 1
+                      }
+                    }
+                  ]
+                },
+                "to_after_key_up": [
+                  {
+                    "set_variable": {
+                      "name": "hrm_d_up",
+                      "value": 1
+                    },
+                    "halt": true
                   }
                 ],
                 "parameters": {
-                  "basic.to_if_alone_timeout_milliseconds": 200
+                  "basic.to_if_alone_timeout_milliseconds": 200,
+                  "basic.to_if_held_down_threshold_milliseconds": 200,
+                  "basic.to_delayed_action_delay_milliseconds": 200
                 },
                 "conditions": [
                   {
@@ -1855,8 +2974,16 @@
                     "identifiers": [
                       {
                         "is_built_in_keyboard": true
+                      },
+                      {
+                        "vendor_id": 10730
                       }
                     ]
+                  },
+                  {
+                    "type": "variable_unless",
+                    "name": "hyper",
+                    "value": 1
                   }
                 ]
               },
@@ -1873,17 +3000,69 @@
                 },
                 "to": [
                   {
-                    "key_code": "left_shift",
-                    "lazy": true
+                    "set_variable": {
+                      "name": "hrm_f_typed",
+                      "value": 0
+                    }
                   }
                 ],
                 "to_if_alone": [
                   {
-                    "key_code": "f"
+                    "key_code": "f",
+                    "conditions": [
+                      {
+                        "type": "variable_unless",
+                        "name": "hrm_f_typed",
+                        "value": 1
+                      }
+                    ],
+                    "halt": true
+                  },
+                  {
+                    "set_variable": {
+                      "name": "hrm_f_typed",
+                      "value": 1
+                    }
+                  }
+                ],
+                "to_if_held_down": [
+                  {
+                    "key_code": "left_shift"
+                  }
+                ],
+                "to_delayed_action": {
+                  "to_if_canceled": [
+                    {
+                      "key_code": "f",
+                      "conditions": [
+                        {
+                          "type": "variable_unless",
+                          "name": "hrm_f_typed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "set_variable": {
+                        "name": "hrm_f_typed",
+                        "value": 1
+                      }
+                    }
+                  ]
+                },
+                "to_after_key_up": [
+                  {
+                    "set_variable": {
+                      "name": "hrm_f_up",
+                      "value": 1
+                    },
+                    "halt": true
                   }
                 ],
                 "parameters": {
-                  "basic.to_if_alone_timeout_milliseconds": 200
+                  "basic.to_if_alone_timeout_milliseconds": 200,
+                  "basic.to_if_held_down_threshold_milliseconds": 200,
+                  "basic.to_delayed_action_delay_milliseconds": 200
                 },
                 "conditions": [
                   {
@@ -1891,8 +3070,16 @@
                     "identifiers": [
                       {
                         "is_built_in_keyboard": true
+                      },
+                      {
+                        "vendor_id": 10730
                       }
                     ]
+                  },
+                  {
+                    "type": "variable_unless",
+                    "name": "hyper",
+                    "value": 1
                   }
                 ]
               },
@@ -1909,17 +3096,69 @@
                 },
                 "to": [
                   {
-                    "key_code": "right_shift",
-                    "lazy": true
+                    "set_variable": {
+                      "name": "hrm_j_typed",
+                      "value": 0
+                    }
                   }
                 ],
                 "to_if_alone": [
                   {
-                    "key_code": "j"
+                    "key_code": "j",
+                    "conditions": [
+                      {
+                        "type": "variable_unless",
+                        "name": "hrm_j_typed",
+                        "value": 1
+                      }
+                    ],
+                    "halt": true
+                  },
+                  {
+                    "set_variable": {
+                      "name": "hrm_j_typed",
+                      "value": 1
+                    }
+                  }
+                ],
+                "to_if_held_down": [
+                  {
+                    "key_code": "right_shift"
+                  }
+                ],
+                "to_delayed_action": {
+                  "to_if_canceled": [
+                    {
+                      "key_code": "j",
+                      "conditions": [
+                        {
+                          "type": "variable_unless",
+                          "name": "hrm_j_typed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "set_variable": {
+                        "name": "hrm_j_typed",
+                        "value": 1
+                      }
+                    }
+                  ]
+                },
+                "to_after_key_up": [
+                  {
+                    "set_variable": {
+                      "name": "hrm_j_up",
+                      "value": 1
+                    },
+                    "halt": true
                   }
                 ],
                 "parameters": {
-                  "basic.to_if_alone_timeout_milliseconds": 200
+                  "basic.to_if_alone_timeout_milliseconds": 200,
+                  "basic.to_if_held_down_threshold_milliseconds": 200,
+                  "basic.to_delayed_action_delay_milliseconds": 200
                 },
                 "conditions": [
                   {
@@ -1927,13 +3166,21 @@
                     "identifiers": [
                       {
                         "is_built_in_keyboard": true
+                      },
+                      {
+                        "vendor_id": 10730
                       }
                     ]
+                  },
+                  {
+                    "type": "variable_unless",
+                    "name": "hyper",
+                    "value": 1
                   }
                 ]
               },
               {
-                "description": "k -> right_control when held",
+                "description": "k -> right_command when held",
                 "type": "basic",
                 "from": {
                   "key_code": "k",
@@ -1945,17 +3192,69 @@
                 },
                 "to": [
                   {
-                    "key_code": "right_control",
-                    "lazy": true
+                    "set_variable": {
+                      "name": "hrm_k_typed",
+                      "value": 0
+                    }
                   }
                 ],
                 "to_if_alone": [
                   {
-                    "key_code": "k"
+                    "key_code": "k",
+                    "conditions": [
+                      {
+                        "type": "variable_unless",
+                        "name": "hrm_k_typed",
+                        "value": 1
+                      }
+                    ],
+                    "halt": true
+                  },
+                  {
+                    "set_variable": {
+                      "name": "hrm_k_typed",
+                      "value": 1
+                    }
+                  }
+                ],
+                "to_if_held_down": [
+                  {
+                    "key_code": "right_command"
+                  }
+                ],
+                "to_delayed_action": {
+                  "to_if_canceled": [
+                    {
+                      "key_code": "k",
+                      "conditions": [
+                        {
+                          "type": "variable_unless",
+                          "name": "hrm_k_typed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "set_variable": {
+                        "name": "hrm_k_typed",
+                        "value": 1
+                      }
+                    }
+                  ]
+                },
+                "to_after_key_up": [
+                  {
+                    "set_variable": {
+                      "name": "hrm_k_up",
+                      "value": 1
+                    },
+                    "halt": true
                   }
                 ],
                 "parameters": {
-                  "basic.to_if_alone_timeout_milliseconds": 200
+                  "basic.to_if_alone_timeout_milliseconds": 200,
+                  "basic.to_if_held_down_threshold_milliseconds": 200,
+                  "basic.to_delayed_action_delay_milliseconds": 200
                 },
                 "conditions": [
                   {
@@ -1963,8 +3262,16 @@
                     "identifiers": [
                       {
                         "is_built_in_keyboard": true
+                      },
+                      {
+                        "vendor_id": 10730
                       }
                     ]
+                  },
+                  {
+                    "type": "variable_unless",
+                    "name": "hyper",
+                    "value": 1
                   }
                 ]
               },
@@ -1981,17 +3288,69 @@
                 },
                 "to": [
                   {
-                    "key_code": "right_option",
-                    "lazy": true
+                    "set_variable": {
+                      "name": "hrm_l_typed",
+                      "value": 0
+                    }
                   }
                 ],
                 "to_if_alone": [
                   {
-                    "key_code": "l"
+                    "key_code": "l",
+                    "conditions": [
+                      {
+                        "type": "variable_unless",
+                        "name": "hrm_l_typed",
+                        "value": 1
+                      }
+                    ],
+                    "halt": true
+                  },
+                  {
+                    "set_variable": {
+                      "name": "hrm_l_typed",
+                      "value": 1
+                    }
+                  }
+                ],
+                "to_if_held_down": [
+                  {
+                    "key_code": "right_option"
+                  }
+                ],
+                "to_delayed_action": {
+                  "to_if_canceled": [
+                    {
+                      "key_code": "l",
+                      "conditions": [
+                        {
+                          "type": "variable_unless",
+                          "name": "hrm_l_typed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "set_variable": {
+                        "name": "hrm_l_typed",
+                        "value": 1
+                      }
+                    }
+                  ]
+                },
+                "to_after_key_up": [
+                  {
+                    "set_variable": {
+                      "name": "hrm_l_up",
+                      "value": 1
+                    },
+                    "halt": true
                   }
                 ],
                 "parameters": {
-                  "basic.to_if_alone_timeout_milliseconds": 200
+                  "basic.to_if_alone_timeout_milliseconds": 200,
+                  "basic.to_if_held_down_threshold_milliseconds": 200,
+                  "basic.to_delayed_action_delay_milliseconds": 200
                 },
                 "conditions": [
                   {
@@ -1999,13 +3358,21 @@
                     "identifiers": [
                       {
                         "is_built_in_keyboard": true
+                      },
+                      {
+                        "vendor_id": 10730
                       }
                     ]
+                  },
+                  {
+                    "type": "variable_unless",
+                    "name": "hyper",
+                    "value": 1
                   }
                 ]
               },
               {
-                "description": "semicolon -> right_command when held",
+                "description": "semicolon -> right_control when held",
                 "type": "basic",
                 "from": {
                   "key_code": "semicolon",
@@ -2017,17 +3384,69 @@
                 },
                 "to": [
                   {
-                    "key_code": "right_command",
-                    "lazy": true
+                    "set_variable": {
+                      "name": "hrm_semicolon_typed",
+                      "value": 0
+                    }
                   }
                 ],
                 "to_if_alone": [
                   {
-                    "key_code": "semicolon"
+                    "key_code": "semicolon",
+                    "conditions": [
+                      {
+                        "type": "variable_unless",
+                        "name": "hrm_semicolon_typed",
+                        "value": 1
+                      }
+                    ],
+                    "halt": true
+                  },
+                  {
+                    "set_variable": {
+                      "name": "hrm_semicolon_typed",
+                      "value": 1
+                    }
+                  }
+                ],
+                "to_if_held_down": [
+                  {
+                    "key_code": "right_control"
+                  }
+                ],
+                "to_delayed_action": {
+                  "to_if_canceled": [
+                    {
+                      "key_code": "semicolon",
+                      "conditions": [
+                        {
+                          "type": "variable_unless",
+                          "name": "hrm_semicolon_typed",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "set_variable": {
+                        "name": "hrm_semicolon_typed",
+                        "value": 1
+                      }
+                    }
+                  ]
+                },
+                "to_after_key_up": [
+                  {
+                    "set_variable": {
+                      "name": "hrm_semicolon_up",
+                      "value": 1
+                    },
+                    "halt": true
                   }
                 ],
                 "parameters": {
-                  "basic.to_if_alone_timeout_milliseconds": 200
+                  "basic.to_if_alone_timeout_milliseconds": 200,
+                  "basic.to_if_held_down_threshold_milliseconds": 200,
+                  "basic.to_delayed_action_delay_milliseconds": 200
                 },
                 "conditions": [
                   {
@@ -2035,14 +3454,36 @@
                     "identifiers": [
                       {
                         "is_built_in_keyboard": true
+                      },
+                      {
+                        "vendor_id": 10730
                       }
                     ]
+                  },
+                  {
+                    "type": "variable_unless",
+                    "name": "hyper",
+                    "value": 1
                   }
                 ]
               }
             ]
           }
         ]
+      },
+      "devices": [
+        {
+          "identifiers": {
+            "is_keyboard": true,
+            "is_pointing_device": true,
+            "product_id": 4097,
+            "vendor_id": 10730
+          },
+          "ignore": false
+        }
+      ],
+      "virtual_hid_keyboard": {
+        "keyboard_type_v2": "ansi"
       }
     }
   ]

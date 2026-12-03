@@ -8,6 +8,9 @@ import {
   homeRowMods,
 } from "./utils";
 
+// Kinesis mWave
+const KINESIS = 10730;
+
 const rules: KarabinerRules[] = [
   // Define the Hyper key itself
   {
@@ -65,6 +68,24 @@ const rules: KarabinerRules[] = [
     spacebar: open(
       "Spotlight"
     ),
+    // Vim-style navigation straight off Hyper, no sublayer needed. Holding
+    // Shift as well selects as you move.
+    h: { description: "Left", to: [{ key_code: "left_arrow" }] },
+    j: { description: "Down", to: [{ key_code: "down_arrow" }] },
+    k: { description: "Up", to: [{ key_code: "up_arrow" }] },
+    l: { description: "Right", to: [{ key_code: "right_arrow" }] },
+    0: {
+      description: "Start of line",
+      to: [{ key_code: "left_arrow", modifiers: ["left_command"] }],
+    },
+    4: {
+      description: "End of line",
+      to: [{ key_code: "right_arrow", modifiers: ["left_command"] }],
+    },
+    g: {
+      description: "Top of document",
+      to: [{ key_code: "up_arrow", modifiers: ["left_command"] }],
+    },
     // b = "B"rowse
     b: {
       t: open("https://twitter.com"),
@@ -288,17 +309,20 @@ const rules: KarabinerRules[] = [
   }),
   // Keep this last. Karabiner stops at the first matching manipulator, so the
   // Hyper sublayers above get first refusal on the home row keys they use.
-  homeRowMods({
-    // GACS, pinky to index, mirrored across both hands
-    a: "left_command",
-    s: "left_option",
-    d: "left_control",
-    f: "left_shift",
-    j: "right_shift",
-    k: "right_control",
-    l: "right_option",
-    semicolon: "right_command",
-  }),
+  homeRowMods(
+    {
+      // CAGS, pinky to index, mirrored across both hands
+      a: "left_control",
+      s: "left_option",
+      d: "left_command",
+      f: "left_shift",
+      j: "right_shift",
+      k: "right_command",
+      l: "right_option",
+      semicolon: "right_control",
+    },
+    { devices: [{ is_built_in_keyboard: true }, { vendor_id: KINESIS }] }
+  ),
 ];
 
 fs.writeFileSync(
@@ -313,6 +337,22 @@ fs.writeFileSync(
           name: "Default",
           complex_modifications: {
             rules,
+          },
+          devices: [
+            {
+              // The mWave reports as both a keyboard and a pointing device,
+              // which Karabiner leaves alone unless told otherwise
+              identifiers: {
+                is_keyboard: true,
+                is_pointing_device: true,
+                product_id: 4097,
+                vendor_id: KINESIS,
+              },
+              ignore: false,
+            },
+          ],
+          virtual_hid_keyboard: {
+            keyboard_type_v2: "ansi",
           },
         },
       ],
